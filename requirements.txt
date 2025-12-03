@@ -1,0 +1,11 @@
+pandas
+numpy
+jupyterlab
+ipykernel
+ipython
+ipython-sql
+sqlalchemy
+
+pymysql              # MySQL
+psycopg2-binary      # PostgreSQL
+pyodbc               # MS SQL Server / ODBC
